@@ -143,6 +143,7 @@ Building, maintaining, and supporting projects focused on music streaming, user 
 <a href="https://github.com/cybruGhost"><img src="https://avatars.githubusercontent.com/u/113809799?v=4" width="54" height="54" alt="cybruGhost" title="cybruGhost" /></a>
 <a href="https://github.com/LeonDayi"><img src="https://avatars.githubusercontent.com/u/253926674?v=4" width="54" height="54" alt="LeonDayi" title="LeonDayi" /></a>
 <a href="https://github.com/PuddleS1ime"><img src="https://avatars.githubusercontent.com/u/108204941?v=4" width="54" height="54" alt="PuddleS1ime" title="PuddleS1ime" /></a>
+<a href="https://github.com/B3onis"><img src="https://avatars.githubusercontent.com/u/362114338?v=4" width="54" height="54" alt="B3onis" title="B3onis" /></a>
 </p>
 <!-- ecosystem-contributors:end -->
 
