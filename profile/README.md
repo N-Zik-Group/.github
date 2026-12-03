@@ -37,6 +37,7 @@ Building, maintaining, and supporting projects focused on music streaming, user 
 | 🖥️ [**N-Zik Desktop Compagnon**](https://github.com/N-Zik-Group/N-Zik-Desktop-Compagnon) | The desktop companion for Windows and Linux: controls your phone's library and playback from a large screen. |
 | 🎨 [**N-Zik Theme Store**](https://github.com/N-Zik-Group/N-Zik-Theme-Store) | The public catalog of community themes for N-Zik on Android. |
 | 🌐 [**N-Zik Website**](https://github.com/N-Zik-Group/N-Zik-Website) | The official website: a zero-build, multilingual static site. |
+| 🧰 [**N-Zik Workspace**](https://github.com/N-Zik-Group/N-Zik-Workspace) | Shared agent rules, BMad setup, and contributor tooling for the N-Zik projects. |
 | 📜 [**Better-Lyrics**](https://github.com/N-Zik-Group/Better-Lyrics) | A library for parsing and managing TTML lyrics, with word-by-word synchronization. |
 | 🎮 [**DiscordRPC**](https://github.com/N-Zik-Group/DiscordRPC) | A standalone Discord Rich Presence client for Android. |
 | 📊 [**Next-Visualizer**](https://github.com/N-Zik-Group/Next-Visualizer) | An audio visualizer library: FFT bars, waves, particles, and more. |
