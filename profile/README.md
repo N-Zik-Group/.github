@@ -8,6 +8,15 @@ An open-source organization dedicated to the development of **N-Zik** and its ec
 
 Building, maintaining, and supporting projects focused on music streaming, user experience, localization, automation, and community-driven innovation.
 
+<p align="center">
+  <a href="https://github.com/N-Zik-Group/N-Zik/blob/main/assets/stats/compatibility.json"><img src="https://raw.githubusercontent.com/N-Zik-Group/N-Zik/main/assets/stats/badges/mobile-release.svg" alt="Minimum Android version and API for the stable N-Zik release" /></a>
+  <a href="https://github.com/N-Zik-Group/N-Zik/blob/main/gradle/libs.versions.toml"><img src="https://raw.githubusercontent.com/N-Zik-Group/N-Zik/main/assets/stats/badges/mobile-main.svg" alt="Minimum Android version and API for N-Zik main" /></a>
+  <a href="https://github.com/N-Zik-Group/N-Zik-Desktop-Compagnon#-requirements"><img src="https://raw.githubusercontent.com/N-Zik-Group/N-Zik/main/assets/stats/badges/desktop-platforms.svg" alt="Supported Windows and Linux systems for Desktop Compagnon" /></a>
+  <a href="https://github.com/N-Zik-Group/N-Zik-Desktop-Compagnon#-requirements"><img src="https://raw.githubusercontent.com/N-Zik-Group/N-Zik/main/assets/stats/badges/desktop-phone.svg" alt="Desktop Compagnon phone pairing requirements" /></a>
+  <a href="https://github.com/N-Zik-Group/N-Zik/blob/main/ComposeN-Zik/build.gradle.kts"><img src="https://raw.githubusercontent.com/N-Zik-Group/N-Zik/main/assets/stats/badges/mobile-stack.svg" alt="N-Zik Android development stack" /></a>
+  <a href="https://github.com/N-Zik-Group/N-Zik-Desktop-Compagnon/blob/main/ComposeN-Zik/build.gradle.kts"><img src="https://raw.githubusercontent.com/N-Zik-Group/N-Zik/main/assets/stats/badges/desktop-stack.svg" alt="Desktop Compagnon development stack" /></a>
+</p>
+
 [![Discord](https://discord.com/api/guilds/1345079801324634193/widget.png?style=shield)](https://discord.gg/bneHC7QRje)
 
 <br>

@@ -1,3 +1,9 @@
+<p align="center">
+  <a href=".github/workflows/profile-contributors.yml"><img src="https://raw.githubusercontent.com/N-Zik-Group/N-Zik/main/assets/stats/badges/github-runner.svg" alt="GitHub Actions runner for contributor updates" /></a>
+  <a href=".github/workflows/profile-contributors.yml"><img src="https://raw.githubusercontent.com/N-Zik-Group/N-Zik/main/assets/stats/badges/github-actions.svg" alt="Contributor automation platform" /></a>
+  <a href=".github/scripts/profile-contributors.py"><img src="https://raw.githubusercontent.com/N-Zik-Group/N-Zik/main/assets/stats/badges/github-scripts.svg" alt="Contributor script runtime" /></a>
+</p>
+
 # 👀 Status
 
 [![Refresh organization profile contributors](https://github.com/N-Zik-Group/.github/actions/workflows/profile-contributors.yml/badge.svg)](https://github.com/N-Zik-Group/.github/actions/workflows/profile-contributors.yml)
